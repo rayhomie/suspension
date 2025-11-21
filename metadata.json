@@ -1,0 +1,5 @@
+{
+  "name": "AutoSuspension Tech",
+  "description": "An interactive visualization and comparison tool for automotive suspension architectures using Gemini AI for technical analysis.",
+  "requestFramePermissions": []
+}
